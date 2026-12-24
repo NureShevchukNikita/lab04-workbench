@@ -1,0 +1,10 @@
+.env
+.venv/
+workbench.db
+workbench.db-journal
+workbench.db-wal
+__pycache__/
+.pytest_cache/
+*.pyc
+runs/
+.adk/
